@@ -1,6 +1,6 @@
 # Serialization and Deserialization
 
-Object transferring or turning into a data format that can be recovered later, such as  **byte stream** or **structured text**. 
+Serialization is the process where an object is transferred or turned into a data format that can be recovered later, such as  **byte stream** or **structured text**. 
 It is used to save or persist the state of the object, when moved accross a network or save it in storage, for example. 
 The reverse process (turning that byte stream into an object again) is called deserialisation.
 
