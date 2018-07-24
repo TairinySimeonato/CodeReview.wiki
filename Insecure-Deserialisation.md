@@ -10,5 +10,5 @@ from byte stream back to object, an attacker is able to maliciously input data, 
 
 
 # Resources
-https://www.youtube.com/watch?v=nkTBwbnfesQ
-https://www.acunetix.com/blog/articles/what-is-insecure-deserialization/
+* https://www.youtube.com/watch?v=nkTBwbnfesQ
+* https://www.acunetix.com/blog/articles/what-is-insecure-deserialization/
