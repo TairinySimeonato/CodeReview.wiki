@@ -1,5 +1,6 @@
-# Serialization
-Object transferring or turning into a **byte stream**. 
+# Serialization and Deserialization
+
+Object transferring or turning into a **byte stream** or ** structured text**. 
 It is used to save or persist the state of the object, when moved accross a network, for example. 
 The reverse process (turning that byte stream into an object again) is called deserialisation.
 
