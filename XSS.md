@@ -15,4 +15,6 @@ def safe():
     first_name = request.args.get('name', '')
     return make_response("Your name is " + escape(first_name))
 ```
-`
+
+# References
+* https://help.semmle.com/wiki/display/PYTHON/Reflected+server-side+cross-site+scripting
