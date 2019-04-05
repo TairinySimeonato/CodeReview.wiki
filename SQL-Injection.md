@@ -11,3 +11,7 @@ curs.execute(cmd)
 cmd = "update people set name=%s where id=%s"
 curs.execute(cmd, (name, id))
 ```
+
+
+# References
+* http://bobby-tables.com/python
