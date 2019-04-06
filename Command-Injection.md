@@ -14,7 +14,9 @@ urlpatterns = [
     url(r'^code-ex1$', code_execution_bad, name='code-execution-bad'),
     url(r'^code-ex2$', code_execution_good, name='code-execution-good')
 ]
-# UNSAFE REQUEST  
+
+# UNSAFE REQUEST 
+ 
 def code_execution(unsafe_request):
     if unsafe_request.method == 'POST':
         first_name = base64.decodestring(unsafe_request.POST.get('first_name', ''))
@@ -22,6 +24,7 @@ def code_execution(unsafe_request):
         exec("setname('%s')" % first_name)
 
 # SAFE REQUEST 
+
 def code_execution(safe_request):
     if safe_request.method == 'POST':
         first_name = base64.decodestring(safe_request.POST.get('first_name', ''))
