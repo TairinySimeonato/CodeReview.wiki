@@ -14,8 +14,6 @@ subprocess.call
     # command is run.
     call(["ls", "-l"])
 ```
-This protection can be disabled – be on the lookout for anything that opens a process in the following manner:
-
 ```
    from subprocess import call
 
@@ -24,3 +22,4 @@ This protection can be disabled – be on the lookout for anything that opens a 
 ```
 # References
 * https://www.hacksplaining.com/prevention/command-execution
+* https://www.kevinlondon.com/2015/07/26/dangerous-python-functions.html
