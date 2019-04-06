@@ -1,11 +1,11 @@
 # Python
-
-exec
-eval
-os.system
-os.popen
-subprocess.popen
-subprocess.call
+Example functions
+* exec
+* eval
+* os.system
+* os.popen
+* subprocess.popen
+* subprocess.call
 
 ```
     from subprocess import call
