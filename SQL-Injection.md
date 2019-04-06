@@ -6,6 +6,13 @@
 cmd = "update people set name='%s' where id='%s'" % (name, id)
 curs.execute(cmd)
 ```
+
+```
+# This is a login form
+
+txtUserId = getRequestString("UserId");
+txtSQL = "SELECT * FROM Users WHERE UserId = " + txtUserId;
+```
 **Safe**
 ```
 cmd = "update people set name=%s where id=%s"
