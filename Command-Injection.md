@@ -35,3 +35,4 @@ def code_execution(safe_request):
 * https://www.hacksplaining.com/prevention/command-execution
 * https://www.kevinlondon.com/2015/07/26/dangerous-python-functions.html
 * https://help.semmle.com/wiki/display/PYTHON/Code+injection
+* https://sethsec.blogspot.com/2016/11/exploiting-python-code-injection-in-web.html
