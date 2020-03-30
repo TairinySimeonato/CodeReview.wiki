@@ -26,7 +26,7 @@ There are many different ways to perform code review. Some of the most common ar
 * This method provides good coverage. However, you will need a good understanding of the framework/language used.
 * You may end up reviewing the same function again and again if it's called multiple times.
 
-##) By functionality
+## By functionality
 * Another common way to do a review is to pick one functionality, for example:
  * "Password reset".
  * "Database access".
